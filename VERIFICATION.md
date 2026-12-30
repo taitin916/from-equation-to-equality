@@ -17,3 +17,11 @@ Python 3.12.3; standard library, plus numpy 1.26.4 in experiments 01 and 03.
 | 09 door constant | results.csv and results.json identical on rerun |
 | 10 door constant II | results.csv and results.json byte-identical on rerun |
 | 11 door constant III | results.csv and results.json byte-identical on rerun |
+| 12 circle 2 Poisson at the door | results.csv and results.json identical on rerun |
+| 13 circle 4 question distance, joint probability | results.csv and results.json identical on rerun |
+| 14 circle 5 river, premium d | results.csv and results.json identical on rerun |
+| 15 circle 5b river, capacity L | results.csv and results.json identical on rerun |
+| 16 circle 3 effort | results.csv and results.json byte-identical on rerun |
+| 17 circle 6 SAT door law | results.csv and results.json identical on rerun |
+| 18 circle 6b SAT median | S identical in all 4000 cases on rerun |
+| 19 circle 7 candidate algorithm | results.csv and results.json identical on rerun |
