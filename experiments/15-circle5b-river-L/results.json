@@ -1,0 +1,57 @@
+{
+  "scenarios": 10368,
+  "rule": "k <= H/4 - L",
+  "strategies": {
+    "blind": {
+      "mean_served": 0.807321,
+      "delta": 0.192679,
+      "censored_fraction": 0.095486
+    },
+    "always_info": {
+      "mean_served": 0.849978,
+      "delta": 0.150022,
+      "censored_fraction": 0.095486
+    },
+    "always_defer": {
+      "mean_served": 0.866645,
+      "delta": 0.133355,
+      "censored_fraction": 0.095486
+    },
+    "old_rule": {
+      "mean_served": 0.874869,
+      "delta": 0.125131,
+      "censored_fraction": 0.095486
+    },
+    "new_rule": {
+      "mean_served": 0.876768,
+      "delta": 0.123232,
+      "censored_fraction": 0.095486
+    },
+    "nomination": {
+      "mean_served": 0.881403,
+      "delta": 0.118597,
+      "censored_fraction": 0.095486
+    }
+  },
+  "gap_old_to_ceiling": 0.006534,
+  "new_minus_old": 0.001899,
+  "gap_closure_fraction": 0.290634,
+  "quarter_gap_target_mean": 0.876502,
+  "guarantee_violations": 0,
+  "raw_choice_guarantee_below_blind": 576,
+  "new_filtered_share": 0.055556,
+  "P1": {
+    "closes_at_least_quarter": true,
+    "losing_triggered": false
+  },
+  "P2": {
+    "no_guarantee_violation": true,
+    "losing_triggered": false
+  },
+  "oracle_ceilings_main_grid": {
+    "H+k": 0.874969,
+    "k+L": 0.876818,
+    "H+k+L": 0.877387,
+    "H+k+d+L": 0.877398
+  }
+}
