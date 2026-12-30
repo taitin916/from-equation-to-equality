@@ -14,3 +14,6 @@ Rerun results for every experiment. Each rerunnable experiment was rerun on a co
 | 07 P vs NP lab session | archival reading, no script |
 
 Python 3.12.3; standard library, plus numpy 1.26.4 in experiments 01 and 03.
+| 09 door constant | results.csv and results.json identical on rerun |
+| 10 door constant II | results.csv and results.json byte-identical on rerun |
+| 11 door constant III | results.csv and results.json byte-identical on rerun |

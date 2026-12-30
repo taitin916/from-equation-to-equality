@@ -1,3 +1,5 @@
+420059c1f4786ab71c625a555c1afa88d24c8446a41d43b8204fa1cc36798c26  ./CIRCLE-1-DOOR-LAW-AR.md
+c374dc2a10f1a6c9084abcc26497b425646d31fffb3817423229ac2e847a8cfb  ./CIRCLE-1-DOOR-LAW-EN.md
 f777697e45dd305a703872b7e0250af055810952eccb8bd41e1df043d8d50beb  ./DIFFERENCES-AR.md
 a51bdf1818f8af04499d33fc6fcfc672daeb672a8bd2fad9202435a3c9c8e6f8  ./DIFFERENCES-EN.md
 ca1d927b060468f46607b98d115771730752aa58e6e23e87c43eaa6fc334f6b5  ./README-AR.md
@@ -6,7 +8,7 @@ bd641d0edd476431177f239d3c9223cbaa4b22571252afd9df35eb8e46bb25b6  ./RESERVATIONS
 e8ce180b8178b471d9c28ecadd4d61a425c4ea45c296a8d322fbdcae31f5baac  ./RESERVATIONS-EN.md
 dbe70d84b39727713b311b160397ecef88c0d449f4ef4dc7b84f9ff6b95c9269  ./TRY-AND-AVOID-AR.md
 cfb6eed6d390892c900473a32a8aad5d535b5ce0b903073db41592384b8c723a  ./TRY-AND-AVOID-EN.md
-8a2730c32c63807814ec06777cf56d98b14c9ba8cdf615b4c41e327c71cd7bb2  ./VERIFICATION.md
+ed9f86e03b4314ae9194a413d018d9d4b9c3d5c9f20471e2d504d903030d8f19  ./VERIFICATION.md
 9d786d8899adda36e9751d8160114083c2731ff8630056e99f26ea45cac9caf1  ./calibration/CALIBRATION-TOOL-EN.md
 2d79a0fe7c5237afd0fecd4a8e9dd97e5e87b0ae5d707d6af734ae6f00c897b4  ./experiments/01-subset-door-law/DECLARATION-EN.md
 77ae1cd44f49e9cc5e914246a44d1ca8638f3ff43aae2c4dd2fdd9b20d770eee  ./experiments/01-subset-door-law/FREEZE.lock
@@ -68,6 +70,22 @@ beb3f89c6aca5d2bbbbbadc1e754fd0b180c7ef90902d4db0b82260eb6c359ca  ./experiments/
 f6ea2f3bb798efe36e84e36542d8d73e5167cc4b634520296f4a641a76dd3b55  ./experiments/09-door-constant/results.csv
 8cd7e6fc07f0017ed9b2b0b5fa72c2632d1e6847457f435ee953216de78b3bb4  ./experiments/09-door-constant/results.json
 a2d314688a71a7c25dc3c61216daf45b2f4cf12ae0d0c3158963c4bdce45b9d6  ./experiments/09-door-constant/run.py
+566b661df3e46314802fac2d4ee9d6423332ab9bcb1304a69a7b99c411b77a45  ./experiments/10-door-constant-II/DECLARATION-EN.md
+94313e716019eb59a4531eae5de160ed449b6646f75cf9ce5efb3df25964c4f0  ./experiments/10-door-constant-II/FREEZE.lock
+d0a295faaf17f1cb282085cec8f1e61eb7988a253c9736c8f20568c334af1375  ./experiments/10-door-constant-II/REPORT-AR.md
+6163cc2768ae1f2180f1c001559467f0a5e37f2014ff1d494ff8a2e1989b50ae  ./experiments/10-door-constant-II/RESERVATIONS-AR.md
+9db32971cceff46d5dc86f339b04b85d95127a45cf46b5ec01d8e81073f2c078  ./experiments/10-door-constant-II/TRY-AND-AVOID-AR.md
+3e9001e396803c23531f6a5f13360add0219a40c583d528dec1f76716cb8da1d  ./experiments/10-door-constant-II/results.csv
+39cb0b7de7bdef2ccb9e1fbdbb1779897e446e0b33e37632494b4c56a2c6f1f8  ./experiments/10-door-constant-II/results.json
+924c023b5b8d12ecc2d905682528915f0a407a27c4b7251dd000b3b4d46b84ec  ./experiments/10-door-constant-II/run.py
+a62958f673c32df35bbbfdfa1507a1e7c781272b92682d9d1900cfd3e724c399  ./experiments/11-door-constant-III/DECLARATION-EN.md
+58483549b606d85e2be90d3dbc8fa055699bd2ef34e099785e8c538f5af65c70  ./experiments/11-door-constant-III/FREEZE.lock
+b2a7fc7076d0235bb910dd4adfe5182c0c1a32c0db6b9d047d6ef18d426bebf3  ./experiments/11-door-constant-III/REPORT-AR.md
+67914a5cd8eb675c051d52ad999062b60dece8de4d2558ff693adb4714e6ff6d  ./experiments/11-door-constant-III/RESERVATIONS-AR.md
+b47782214da717be63e5fe0a5cd2ba6ca2eb9782c5a463735a7a71849695567a  ./experiments/11-door-constant-III/TRY-AND-AVOID-AR.md
+ae5b6d99e1daa96e749b88f4e989972d6cadfe19cf4dc9d72206b6989700cc8b  ./experiments/11-door-constant-III/results.csv
+47caaa458f30c3df186092caf1538aa6491d91225f1944e33aeceb68632f90ec  ./experiments/11-door-constant-III/results.json
+7c5a6bf2f10643363b37a3c603b33207f80e2b3ad495179bc460b506de4855b7  ./experiments/11-door-constant-III/run.py
 938909059020d10219b5ca785e19d15ef872685bcd7455f628b539f5889ea847  ./papers/ALPHA-PAPER-AR.md
 2a352e2f03df80137440cf96d3972e0a56f0d469bbae1fda6b69001a9b1238c8  ./papers/ALPHA-PAPER-EN.md
 f138f98d578c48cb6e3c8d233b42919a09909fcbdd92b7aa0228f5a38fca1596  ./papers/COUNTER-PAPER-AR.md
