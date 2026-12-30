@@ -25,3 +25,5 @@ Python 3.12.3; standard library, plus numpy 1.26.4 in experiments 01 and 03.
 | 17 circle 6 SAT door law | results.csv and results.json identical on rerun |
 | 18 circle 6b SAT median | S identical in all 4000 cases on rerun |
 | 19 circle 7 candidate algorithm | results.csv and results.json identical on rerun |
+| measurements paper | archival: every number is from experiments 01 and 09–19 above, each rerun as listed |
+| lean formal proof | `lake build` completed successfully (Lean 4.14 + Mathlib), no `sorry` in LeanProof/ |

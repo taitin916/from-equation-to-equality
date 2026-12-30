@@ -24,6 +24,28 @@
 - `TRY-AND-AVOID-AR.md` — جرّبوا الطرق دي / مش بننصح بالطرق دي.
 - `RESERVATIONS-AR.md` — التحفظات أخيرًا، بتماثل.
 
+## الأوراق
+
+- `papers/MEASUREMENTS-PAPER-AR.md` / `papers/MEASUREMENTS-PAPER-EN.md` — قوانين تُنبئ بها قبل أن تُرى: قياسات الدوائر المقفولة في ورقة واحدة.
+- `papers/ALPHA-PAPER-AR.md` / `papers/ALPHA-PAPER-EN.md` — ورقة ألفا الواحدة.
+- `papers/QUESTION-MAP-AR.md` / `papers/QUESTION-MAP-EN.md` — الورقة المضادة: خريطة نطاقات السؤال.
+- `papers/COUNTER-PAPER-AR.md` / `papers/COUNTER-PAPER-EN.md` — الورقة المضادة، صورتها الأولى.
+- `receivers/` — ما وصل إلى المستقبِلين، وما تغير.
+
+## الدوائر
+
+- `CIRCLE-1-DOOR-LAW-AR.md` / `CIRCLE-1-DOOR-LAW-EN.md` — الدائرة 1: قانون الباب، مقفولة.
+- `CIRCLE-2-POISSON-AR.md` / `CIRCLE-2-POISSON-EN.md` — الدائرة 2: بواسون عند الباب.
+- `CIRCLE-3-EFFORT-AR.md` / `CIRCLE-3-EFFORT-EN.md` — الدائرة 3: الجهد.
+- `CIRCLE-4-DISTANCE-AR.md` / `CIRCLE-4-DISTANCE-EN.md` — الدائرة 4: المسافة بين السؤالين.
+- `CIRCLE-5-RIVER-AR.md` / `CIRCLE-5-RIVER-EN.md` — الدائرة 5: النهر والرقم الثاني.
+- `CIRCLE-6-SAT-AR.md` / `CIRCLE-6-SAT-EN.md` — الدائرة 6: قانون الباب في SAT.
+- `CIRCLE-7-CANDIDATE-AR.md` / `CIRCLE-7-CANDIDATE-EN.md` — الدائرة 7: الخوارزمية المرشحة.
+
+## البرهنة الشكلية
+
+- `lean/` — قطعة صغيرة مقاسة في Lean 4: التباين الشرطي نظرية، والمفتاح المزروع يُعدّ، وعامل القاسم المشترك، وتعريفات القصور. والمفتوح مكتوب كمفتوح هناك.
+
 ## العمل السابق
 
 المستودعات السابقة كانت أطروحات غير مكتملة على الطريق إلى هذا. تبقى كما كُتبت. وهذا المستودع هو الطرح النهائي.

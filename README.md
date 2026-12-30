@@ -24,6 +24,28 @@ Governing form **G = (μ, γ, A, δmax, π)**, with κ as the confirming door. �
 - `TRY-AND-AVOID-EN.md` — methods to try, methods to avoid.
 - `RESERVATIONS-EN.md` — reservations, last, symmetric.
 
+## Papers
+
+- `papers/MEASUREMENTS-PAPER-EN.md` / `papers/MEASUREMENTS-PAPER-AR.md` — Laws Predicted Before They Were Seen: the measurements of the closed circles in one paper.
+- `papers/ALPHA-PAPER-EN.md` / `papers/ALPHA-PAPER-AR.md` — the one alphaXiv paper.
+- `papers/QUESTION-MAP-EN.md` / `papers/QUESTION-MAP-AR.md` — the counter-paper: a map of the question's scopes.
+- `papers/COUNTER-PAPER-EN.md` / `papers/COUNTER-PAPER-AR.md` — the counter-paper, first form.
+- `receivers/` — what arrived at the receivers, and what changed.
+
+## The circles
+
+- `CIRCLE-1-DOOR-LAW-EN.md` / `CIRCLE-1-DOOR-LAW-AR.md` — Circle 1: the door law, closed.
+- `CIRCLE-2-POISSON-EN.md` / `CIRCLE-2-POISSON-AR.md` — Circle 2: Poisson at the door.
+- `CIRCLE-3-EFFORT-EN.md` / `CIRCLE-3-EFFORT-AR.md` — Circle 3: effort.
+- `CIRCLE-4-DISTANCE-EN.md` / `CIRCLE-4-DISTANCE-AR.md` — Circle 4: the distance between the two questions.
+- `CIRCLE-5-RIVER-EN.md` / `CIRCLE-5-RIVER-AR.md` — Circle 5: the river and the second number.
+- `CIRCLE-6-SAT-EN.md` / `CIRCLE-6-SAT-AR.md` — Circle 6: the door law in SAT.
+- `CIRCLE-7-CANDIDATE-EN.md` / `CIRCLE-7-CANDIDATE-AR.md` — Circle 7: the candidate algorithm.
+
+## Formal proof
+
+- `lean/` — a small measured piece in Lean 4: the conditional variance as a theorem, the planted key counted, the gcd factor, and the deficiency definitions. What is open is written as open there.
+
 ## Earlier work
 
 The earlier repositories were incomplete theses on the road to this one. They remain as they were written. This repository is the final presentation.
