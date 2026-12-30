@@ -30,6 +30,7 @@ Governing form **G = (μ, γ, A, δmax, π)**, with κ as the confirming door. �
 - `papers/ALPHA-PAPER-EN.md` / `papers/ALPHA-PAPER-AR.md` — the one alphaXiv paper.
 - `papers/QUESTION-MAP-EN.md` / `papers/QUESTION-MAP-AR.md` — the counter-paper: a map of the question's scopes.
 - `papers/COUNTER-PAPER-EN.md` / `papers/COUNTER-PAPER-AR.md` — the counter-paper, first form.
+- `papers/REJECTED-KEY-PAPER-EN.md` / `papers/REJECTED-KEY-PAPER-AR.md` — the rejected key remembers its maker: ship, key, archive, recognition before re-examination.
 - `receivers/` — what arrived at the receivers, and what changed.
 
 ## The circles

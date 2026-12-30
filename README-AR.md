@@ -30,6 +30,7 @@
 - `papers/ALPHA-PAPER-AR.md` / `papers/ALPHA-PAPER-EN.md` — ورقة ألفا الواحدة.
 - `papers/QUESTION-MAP-AR.md` / `papers/QUESTION-MAP-EN.md` — الورقة المضادة: خريطة نطاقات السؤال.
 - `papers/COUNTER-PAPER-AR.md` / `papers/COUNTER-PAPER-EN.md` — الورقة المضادة، صورتها الأولى.
+- `papers/REJECTED-KEY-PAPER-AR.md` / `papers/REJECTED-KEY-PAPER-EN.md` — المفتاح المرفوض يتذكّر صانعه: السفينة والمفتاح والأرشيف، التعرّف قبل إعادة الفحص.
 - `receivers/` — ما وصل إلى المستقبِلين، وما تغير.
 
 ## الدوائر
