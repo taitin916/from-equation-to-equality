@@ -1,0 +1,99 @@
+{
+  "scenarios": 10368,
+  "strategies": {
+    "blind": {
+      "mean_served": 0.807321,
+      "delta": 0.192679,
+      "censored_fraction": 0.095486
+    },
+    "always_info": {
+      "mean_served": 0.849978,
+      "delta": 0.150022,
+      "censored_fraction": 0.095486
+    },
+    "always_defer": {
+      "mean_served": 0.866645,
+      "delta": 0.133355,
+      "censored_fraction": 0.095486
+    },
+    "rule": {
+      "mean_served": 0.874869,
+      "delta": 0.125131,
+      "censored_fraction": 0.095486
+    },
+    "nomination": {
+      "mean_served": 0.881403,
+      "delta": 0.118597,
+      "censored_fraction": 0.095486
+    }
+  },
+  "defer_minus_info_by_k": {
+    "0": -0.037869,
+    "1": -0.018396,
+    "2": -0.014113,
+    "3": -0.001555,
+    "5": 0.016095,
+    "8": 0.039272,
+    "10": 0.047924,
+    "15": 0.059324,
+    "20": 0.059324
+  },
+  "defer_minus_info_by_H_k": {
+    "H10_k0": -0.017708,
+    "H10_k1": -0.004745,
+    "H10_k2": -0.000116,
+    "H10_k3": 0.011921,
+    "H10_k5": 0.038773,
+    "H10_k8": 0.05544,
+    "H10_k10": 0.056366,
+    "H10_k15": 0.060995,
+    "H10_k20": 0.060995,
+    "H20_k0": -0.041667,
+    "H20_k1": -0.019907,
+    "H20_k2": -0.013426,
+    "H20_k3": -0.002315,
+    "H20_k5": 0.010648,
+    "H20_k8": 0.035648,
+    "H20_k10": 0.049537,
+    "H20_k15": 0.060185,
+    "H20_k20": 0.060185,
+    "H40_k0": -0.047512,
+    "H40_k1": -0.025984,
+    "H40_k2": -0.024132,
+    "H40_k3": -0.00978,
+    "H40_k5": 0.006424,
+    "H40_k8": 0.032118,
+    "H40_k10": 0.040683,
+    "H40_k15": 0.057349,
+    "H40_k20": 0.057349
+  },
+  "crossover_k_star": {
+    "10": 3,
+    "20": 5,
+    "40": 5
+  },
+  "P1": {
+    "rule_minus_best_always": 0.008224,
+    "holds": true,
+    "losing_triggered": false
+  },
+  "P2": {
+    "diff_k01": -0.028132,
+    "diff_k1520": 0.059324,
+    "holds": true
+  },
+  "P3": {
+    "k_star": [
+      3,
+      5,
+      5
+    ],
+    "holds": true,
+    "losing_triggered": false
+  },
+  "P4": {
+    "info_filtered_share_k_ge_5": 0.786806,
+    "holds": true
+  },
+  "sanity_nomination_dominates": true
+}
