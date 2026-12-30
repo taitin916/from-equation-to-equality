@@ -1,0 +1,302 @@
+[
+ {
+  "type": "SAT",
+  "n": 12,
+  "rep": 0,
+  "states": 4096,
+  "S": 14,
+  "log2S": 3.807,
+  "filter_ok": false,
+  "time": 0.016
+ },
+ {
+  "type": "SUBSET",
+  "n": 12,
+  "rep": 0,
+  "states": 4096,
+  "S": 7,
+  "log2S": 2.807,
+  "filter_ok": false,
+  "time": 0.006
+ },
+ {
+  "type": "SAT",
+  "n": 12,
+  "rep": 1,
+  "states": 4096,
+  "S": 8,
+  "log2S": 3.0,
+  "filter_ok": false,
+  "time": 0.017
+ },
+ {
+  "type": "SUBSET",
+  "n": 12,
+  "rep": 1,
+  "states": 4096,
+  "S": 11,
+  "log2S": 3.459,
+  "filter_ok": false,
+  "time": 0.006
+ },
+ {
+  "type": "SAT",
+  "n": 12,
+  "rep": 2,
+  "states": 4096,
+  "S": 2,
+  "log2S": 1.0,
+  "filter_ok": false,
+  "time": 0.016
+ },
+ {
+  "type": "SUBSET",
+  "n": 12,
+  "rep": 2,
+  "states": 4096,
+  "S": 3,
+  "log2S": 1.585,
+  "filter_ok": false,
+  "time": 0.006
+ },
+ {
+  "type": "SAT",
+  "n": 12,
+  "rep": 3,
+  "states": 4096,
+  "S": 16,
+  "log2S": 4.0,
+  "filter_ok": false,
+  "time": 0.019
+ },
+ {
+  "type": "SUBSET",
+  "n": 12,
+  "rep": 3,
+  "states": 4096,
+  "S": 15,
+  "log2S": 3.907,
+  "filter_ok": true,
+  "time": 0.006
+ },
+ {
+  "type": "SAT",
+  "n": 12,
+  "rep": 4,
+  "states": 4096,
+  "S": 10,
+  "log2S": 3.322,
+  "filter_ok": false,
+  "time": 0.017
+ },
+ {
+  "type": "SUBSET",
+  "n": 12,
+  "rep": 4,
+  "states": 4096,
+  "S": 6,
+  "log2S": 2.585,
+  "filter_ok": false,
+  "time": 0.006
+ },
+ {
+  "type": "SAT",
+  "n": 16,
+  "rep": 0,
+  "states": 65536,
+  "S": 14,
+  "log2S": 3.807,
+  "filter_ok": false,
+  "time": 0.272
+ },
+ {
+  "type": "SUBSET",
+  "n": 16,
+  "rep": 0,
+  "states": 65536,
+  "S": 260,
+  "log2S": 8.022,
+  "filter_ok": false,
+  "time": 0.121
+ },
+ {
+  "type": "SAT",
+  "n": 16,
+  "rep": 1,
+  "states": 65536,
+  "S": 3,
+  "log2S": 1.585,
+  "filter_ok": false,
+  "time": 0.244
+ },
+ {
+  "type": "SUBSET",
+  "n": 16,
+  "rep": 1,
+  "states": 65536,
+  "S": 190,
+  "log2S": 7.57,
+  "filter_ok": false,
+  "time": 0.123
+ },
+ {
+  "type": "SAT",
+  "n": 16,
+  "rep": 2,
+  "states": 65536,
+  "S": 7,
+  "log2S": 2.807,
+  "filter_ok": false,
+  "time": 0.228
+ },
+ {
+  "type": "SUBSET",
+  "n": 16,
+  "rep": 2,
+  "states": 65536,
+  "S": 201,
+  "log2S": 7.651,
+  "filter_ok": false,
+  "time": 0.124
+ },
+ {
+  "type": "SAT",
+  "n": 16,
+  "rep": 3,
+  "states": 65536,
+  "S": 23,
+  "log2S": 4.524,
+  "filter_ok": false,
+  "time": 0.247
+ },
+ {
+  "type": "SUBSET",
+  "n": 16,
+  "rep": 3,
+  "states": 65536,
+  "S": 151,
+  "log2S": 7.238,
+  "filter_ok": false,
+  "time": 0.122
+ },
+ {
+  "type": "SAT",
+  "n": 16,
+  "rep": 4,
+  "states": 65536,
+  "S": 9,
+  "log2S": 3.17,
+  "filter_ok": false,
+  "time": 0.263
+ },
+ {
+  "type": "SUBSET",
+  "n": 16,
+  "rep": 4,
+  "states": 65536,
+  "S": 206,
+  "log2S": 7.687,
+  "filter_ok": false,
+  "time": 0.125
+ },
+ {
+  "type": "SAT",
+  "n": 20,
+  "rep": 0,
+  "states": 1048576,
+  "S": 148,
+  "log2S": 7.209,
+  "filter_ok": false,
+  "time": 3.963
+ },
+ {
+  "type": "SUBSET",
+  "n": 20,
+  "rep": 0,
+  "states": 1048576,
+  "S": 1608,
+  "log2S": 10.651,
+  "filter_ok": true,
+  "time": 2.378
+ },
+ {
+  "type": "SAT",
+  "n": 20,
+  "rep": 1,
+  "states": 1048576,
+  "S": 4,
+  "log2S": 2.0,
+  "filter_ok": false,
+  "time": 4.262
+ },
+ {
+  "type": "SUBSET",
+  "n": 20,
+  "rep": 1,
+  "states": 1048576,
+  "S": 1737,
+  "log2S": 10.762,
+  "filter_ok": true,
+  "time": 2.37
+ },
+ {
+  "type": "SAT",
+  "n": 20,
+  "rep": 2,
+  "states": 1048576,
+  "S": 62,
+  "log2S": 5.954,
+  "filter_ok": false,
+  "time": 3.909
+ },
+ {
+  "type": "SUBSET",
+  "n": 20,
+  "rep": 2,
+  "states": 1048576,
+  "S": 1090,
+  "log2S": 10.09,
+  "filter_ok": true,
+  "time": 2.316
+ },
+ {
+  "type": "SAT",
+  "n": 20,
+  "rep": 3,
+  "states": 1048576,
+  "S": 35,
+  "log2S": 5.129,
+  "filter_ok": false,
+  "time": 4.054
+ },
+ {
+  "type": "SUBSET",
+  "n": 20,
+  "rep": 3,
+  "states": 1048576,
+  "S": 3347,
+  "log2S": 11.709,
+  "filter_ok": false,
+  "time": 2.333
+ },
+ {
+  "type": "SAT",
+  "n": 20,
+  "rep": 4,
+  "states": 1048576,
+  "S": 18,
+  "log2S": 4.17,
+  "filter_ok": false,
+  "time": 4.517
+ },
+ {
+  "type": "SUBSET",
+  "n": 20,
+  "rep": 4,
+  "states": 1048576,
+  "S": 959,
+  "log2S": 9.905,
+  "filter_ok": false,
+  "time": 2.345
+ }
+]
