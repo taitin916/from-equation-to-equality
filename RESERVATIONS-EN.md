@@ -1,0 +1,5 @@
+# Reservations
+
+These experiments are measurements on generated instances and bounded sizes, with frozen declarations and declared losing conditions. They are not a classical proof in the standard Turing-machine sense, and the equality claimed in the paper is realized inside the declared scope, with its deficiency named. The subset-sum law is tested at n ≤ 24 at the boundary and n ≤ 44 for the ceiling; the question-distance ladder uses one problem family; the river rule uses a deterministic scenario family. One prediction lost on real solvers and is declared in the paper. The reservations are the experiment's memory: the equation is neither claimed 100% right here nor 100% wrong. Try first. A partial error, kept with the researcher's comment naming the flawed line, is worth more than silence.
+
+The finer-threshold question was answered after the run: the best possible threshold per size and fee gives 0.87497, the rule 0.87487. The gap is 0.0001; the remaining gap to the ceiling (0.0065) comes from d, L and budget, not from the threshold.
