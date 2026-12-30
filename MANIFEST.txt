@@ -60,6 +60,12 @@ b0bbeda92acea63d0ce2787fed379ce15d44829bdb8367b86f974c094d7f7267  ./experiments/
 01855b915181c8141ee3d1126b139f2c7d777ede060cef11db97126df6ded5b6  ./experiments/08-question-distance/experiment.py
 fa639f2a4459bb488197635f2604890a1aee3605e27f98215bf77af117180821  ./experiments/08-question-distance/results.csv
 214c764518123ccecbbd717bfa730c11c0b39bcd2642585f87f54ea5ff2e8f38  ./experiments/08-question-distance/results.json
+938909059020d10219b5ca785e19d15ef872685bcd7455f628b539f5889ea847  ./papers/ALPHA-PAPER-AR.md
+2a352e2f03df80137440cf96d3972e0a56f0d469bbae1fda6b69001a9b1238c8  ./papers/ALPHA-PAPER-EN.md
+f138f98d578c48cb6e3c8d233b42919a09909fcbdd92b7aa0228f5a38fca1596  ./papers/COUNTER-PAPER-AR.md
+d32214df7dd20c5d84fdee1f44d724108db2687949622be553d8cc837519080f  ./papers/COUNTER-PAPER-EN.md
+11eb112f99ce81777ac3ec26b3c619851e9cfb5b9cb80dcf859474779f70886f  ./papers/QUESTION-MAP-AR.md
+f3bfd569f26b9b7ab71d20a4bf50e03e3ebecf23d68bae4b88dfeb596c9fc21c  ./papers/QUESTION-MAP-EN.md
 9095c6fc148dc70f42127653b7ef12d34e165415d114dc6b9363d3dbae98313c  ./receivers/Knowledge-Transfer-II-AR.md
 00c73df8342375b03f12c5181c2a4f968e3af456c5fe575b5480075dd9e82cfd  ./receivers/SOE-From-the-Equation-to-Equality-EN.md
 d258b885b4434596f9b2264e0acfdb5524796aa002c7dd32ad771d0985d89832  ./thesis/PAPER-AR.md
