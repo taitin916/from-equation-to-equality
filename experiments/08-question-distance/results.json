@@ -1,0 +1,274 @@
+{
+  "cells": [
+    {
+      "W": 50,
+      "attempts": 20000,
+      "cases": 10,
+      "conditions": {
+        "card": 0.929984932194877,
+        "diff": 0.008839779005524863,
+        "first": 0.5010045203415369
+      },
+      "degrees": {
+        "0": {
+          "censored_fraction": 0.5565723793677204,
+          "conversion": 1.0,
+          "converted": 19910,
+          "delta": 0.0
+        },
+        "1": {
+          "censored_fraction": 0.6101497504159734,
+          "conversion": 0.929984932194877,
+          "converted": 18516,
+          "delta": 0.07001506780512301
+        },
+        "2": {
+          "censored_fraction": 0.6618968386023295,
+          "conversion": 0.4458061275740834,
+          "converted": 8876,
+          "delta": 0.5541938724259166
+        },
+        "3": {
+          "censored_fraction": 0.5,
+          "conversion": 0.008839779005524863,
+          "converted": 176,
+          "delta": 0.9911602209944751
+        }
+      },
+      "failures": 19910,
+      "hits": 90,
+      "k": 8,
+      "n": 12
+    },
+    {
+      "W": 500,
+      "attempts": 20000,
+      "cases": 10,
+      "conditions": {
+        "card": 0.9272490743520464,
+        "diff": 0.002251576103272291,
+        "first": 0.5036025217652357
+      },
+      "degrees": {
+        "0": {
+          "censored_fraction": 0.7000833194467588,
+          "conversion": 1.0,
+          "converted": 19986,
+          "delta": 0.0
+        },
+        "1": {
+          "censored_fraction": 0.7281286452257957,
+          "conversion": 0.9272490743520464,
+          "converted": 18532,
+          "delta": 0.0727509256479536
+        },
+        "2": {
+          "censored_fraction": 0.8155807365439094,
+          "conversion": 0.4464124887421195,
+          "converted": 8922,
+          "delta": 0.5535875112578805
+        },
+        "3": {
+          "censored_fraction": 0.52,
+          "conversion": 0.002251576103272291,
+          "converted": 45,
+          "delta": 0.9977484238967277
+        }
+      },
+      "failures": 19986,
+      "hits": 14,
+      "k": 8,
+      "n": 12
+    },
+    {
+      "W": 50,
+      "attempts": 20000,
+      "cases": 10,
+      "conditions": {
+        "card": 0.8984473142053163,
+        "diff": 0.006381588864881162,
+        "first": 0.4974624390734134
+      },
+      "degrees": {
+        "0": {
+          "censored_fraction": 0.49950062421972535,
+          "conversion": 1.0,
+          "converted": 19901,
+          "delta": 0.0
+        },
+        "1": {
+          "censored_fraction": 0.5752808988764044,
+          "conversion": 0.8984473142053163,
+          "converted": 17880,
+          "delta": 0.10155268579468368
+        },
+        "2": {
+          "censored_fraction": 0.6139825218476904,
+          "conversion": 0.42555650469825634,
+          "converted": 8469,
+          "delta": 0.5744434953017437
+        },
+        "3": {
+          "censored_fraction": 0.7,
+          "conversion": 0.006381588864881162,
+          "converted": 127,
+          "delta": 0.9936184111351188
+        }
+      },
+      "failures": 19901,
+      "hits": 99,
+      "k": 10,
+      "n": 16
+    },
+    {
+      "W": 500,
+      "attempts": 20000,
+      "cases": 10,
+      "conditions": {
+        "card": 0.8955320958623105,
+        "diff": 0.0010006504227748037,
+        "first": 0.49872417071096214
+      },
+      "degrees": {
+        "0": {
+          "censored_fraction": 0.5836145481814773,
+          "conversion": 1.0,
+          "converted": 19987,
+          "delta": 0.0
+        },
+        "1": {
+          "censored_fraction": 0.6418697662792151,
+          "conversion": 0.8955320958623105,
+          "converted": 17899,
+          "delta": 0.10446790413768947
+        },
+        "2": {
+          "censored_fraction": 0.6862517185351831,
+          "conversion": 0.42467603942562665,
+          "converted": 8488,
+          "delta": 0.5753239605743734
+        },
+        "3": {
+          "censored_fraction": 0.7,
+          "conversion": 0.0010006504227748037,
+          "converted": 20,
+          "delta": 0.9989993495772252
+        }
+      },
+      "failures": 19987,
+      "hits": 13,
+      "k": 10,
+      "n": 16
+    },
+    {
+      "W": 50,
+      "attempts": 20000,
+      "cases": 10,
+      "conditions": {
+        "card": 0.9416160906856599,
+        "diff": 0.010834127501630136,
+        "first": 0.4972663891257461
+      },
+      "degrees": {
+        "0": {
+          "censored_fraction": 0.47592407592407593,
+          "conversion": 1.0,
+          "converted": 19937,
+          "delta": 0.0
+        },
+        "1": {
+          "censored_fraction": 0.5443556443556443,
+          "conversion": 0.9416160906856599,
+          "converted": 18773,
+          "delta": 0.05838390931434012
+        },
+        "2": {
+          "censored_fraction": 0.5776223776223777,
+          "conversion": 0.45392987911922555,
+          "converted": 9050,
+          "delta": 0.5460701208807744
+        },
+        "3": {
+          "censored_fraction": 0.4,
+          "conversion": 0.010834127501630136,
+          "converted": 216,
+          "delta": 0.9891658724983698
+        }
+      },
+      "failures": 19937,
+      "hits": 63,
+      "k": 13,
+      "n": 20
+    },
+    {
+      "W": 500,
+      "attempts": 20000,
+      "cases": 10,
+      "conditions": {
+        "card": 0.9437274909963985,
+        "diff": 0.0013005202080832333,
+        "first": 0.4960484193677471
+      },
+      "degrees": {
+        "0": {
+          "censored_fraction": 0.5602439756024398,
+          "conversion": 1.0,
+          "converted": 19992,
+          "delta": 0.0
+        },
+        "1": {
+          "censored_fraction": 0.6092690730926907,
+          "conversion": 0.9437274909963985,
+          "converted": 18867,
+          "delta": 0.05627250900360148
+        },
+        "2": {
+          "censored_fraction": 0.6393060693930608,
+          "conversion": 0.45428171268507406,
+          "converted": 9082,
+          "delta": 0.545718287314926
+        },
+        "3": {
+          "censored_fraction": 0.6,
+          "conversion": 0.0013005202080832333,
+          "converted": 26,
+          "delta": 0.9986994797919168
+        }
+      },
+      "failures": 19992,
+      "hits": 8,
+      "k": 13,
+      "n": 20
+    }
+  ],
+  "overall": {
+    "0": {
+      "censored_fraction": 0.5626564871236995,
+      "conversion": 1.0,
+      "converted": 119713,
+      "delta": 0.0,
+      "failures": 119713
+    },
+    "1": {
+      "censored_fraction": 0.6181756297076206,
+      "conversion": 0.9227652802953731,
+      "converted": 110467,
+      "delta": 0.07723471970462692,
+      "failures": 119713
+    },
+    "2": {
+      "censored_fraction": 0.6657733770907585,
+      "conversion": 0.4417815943130654,
+      "converted": 52887,
+      "delta": 0.5582184056869346,
+      "failures": 119713
+    },
+    "3": {
+      "censored_fraction": 0.57,
+      "conversion": 0.005095520118951158,
+      "converted": 610,
+      "delta": 0.9949044798810488,
+      "failures": 119713
+    }
+  }
+}
