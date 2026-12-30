@@ -1,0 +1,55 @@
+{
+  "scenarios": 10368,
+  "alpha": 0.5,
+  "strategies": {
+    "blind": {
+      "mean_served": 0.807321,
+      "delta": 0.192679,
+      "censored_fraction": 0.095486
+    },
+    "always_info": {
+      "mean_served": 0.849978,
+      "delta": 0.150022,
+      "censored_fraction": 0.095486
+    },
+    "always_defer": {
+      "mean_served": 0.866645,
+      "delta": 0.133355,
+      "censored_fraction": 0.095486
+    },
+    "old_rule": {
+      "mean_served": 0.874869,
+      "delta": 0.125131,
+      "censored_fraction": 0.095486
+    },
+    "new_rule": {
+      "mean_served": 0.874904,
+      "delta": 0.125096,
+      "censored_fraction": 0.095486
+    },
+    "nomination": {
+      "mean_served": 0.881403,
+      "delta": 0.118597,
+      "censored_fraction": 0.095486
+    }
+  },
+  "gap_old_to_ceiling": 0.006534,
+  "new_minus_old": 3.5e-05,
+  "gap_closure_fraction": 0.005357,
+  "half_gap_target_mean": 0.878136,
+  "guarantee_violations": 0,
+  "raw_choice_guarantee_below_blind": 566,
+  "new_filtered_share": 0.054591,
+  "P1": {
+    "closes_at_least_half": false,
+    "losing_triggered": true
+  },
+  "P2": {
+    "no_guarantee_violation": true,
+    "losing_triggered": false
+  },
+  "diagnostic_best_aggregate_by_cells": {
+    "H+k+d": 0.875046,
+    "k+d+L": 0.876829
+  }
+}
