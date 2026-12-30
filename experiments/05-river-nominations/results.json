@@ -1,0 +1,82 @@
+{
+  "scenarios": 5760,
+  "arms": {
+    "blind": {
+      "delta": 0.2096,
+      "mean_guarantee": 19.76
+    },
+    "info": {
+      "delta": 0.2216,
+      "mean_guarantee": 19.459
+    },
+    "defer": {
+      "delta": 0.2096,
+      "mean_guarantee": 19.76
+    },
+    "nom": {
+      "delta": 0.2096,
+      "mean_guarantee": 19.76
+    }
+  },
+  "censored_fraction": 1.0,
+  "delta_max_nomination": 0.1,
+  "nomination_within_delta_max": false,
+  "P1": {
+    "scenarios": 1296,
+    "defer_ge_info": 1.0,
+    "defer_gt_info": 0.466,
+    "holds": true,
+    "losing_triggered": false
+  },
+  "P2": {
+    "scenarios": 1980,
+    "defer_eq_blind": 1.0,
+    "holds": true,
+    "losing_triggered": false
+  },
+  "P3": {
+    "improvement_tight": 0.0,
+    "improvement_loose": 0.0,
+    "holds": false,
+    "losing_triggered": true
+  },
+  "nomination_distribution": {
+    "info": 1370,
+    "defer": 3820,
+    "blind": 570
+  },
+  "sanity_nomination_dominates": true,
+  "by_info_fee": {
+    "0": {
+      "defer_ge_info": 1.0,
+      "defer_gt_info": 0.0,
+      "defer_gt_blind": 0.0
+    },
+    "1": {
+      "defer_ge_info": 1.0,
+      "defer_gt_info": 0.0972,
+      "defer_gt_blind": 0.0
+    },
+    "2": {
+      "defer_ge_info": 1.0,
+      "defer_gt_info": 0.1528,
+      "defer_gt_blind": 0.0
+    },
+    "5": {
+      "defer_ge_info": 1.0,
+      "defer_gt_info": 0.4271,
+      "defer_gt_blind": 0.0
+    },
+    "10": {
+      "defer_ge_info": 1.0,
+      "defer_gt_info": 0.8299,
+      "defer_gt_blind": 0.0
+    }
+  },
+  "defer_gt_blind_by_premium": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0
+  }
+}

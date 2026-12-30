@@ -1,0 +1,60 @@
+{
+  "blind_mean_outcome": 0.8073,
+  "info_mean_outcome": 0.8879,
+  "defer_mean_outcome": 0.8666,
+  "P1_mean": {
+    "n": 1296,
+    "defer_mean_ge_info": 0.7361,
+    "defer_mean_gt_info": 0.4645,
+    "defer_mean_gt_blind": 0.9722
+  },
+  "k0": {
+    "defer_mean_gt_info": 0.0,
+    "info_mean_gt_blind": 0.9792,
+    "defer_mean_gt_blind": 0.9792
+  },
+  "k1": {
+    "defer_mean_gt_info": 0.0998,
+    "info_mean_gt_blind": 0.9792,
+    "defer_mean_gt_blind": 0.9792
+  },
+  "k2": {
+    "defer_mean_gt_info": 0.1241,
+    "info_mean_gt_blind": 0.9722,
+    "defer_mean_gt_blind": 0.9792
+  },
+  "k5": {
+    "defer_mean_gt_info": 0.2769,
+    "info_mean_gt_blind": 0.9097,
+    "defer_mean_gt_blind": 0.9792
+  },
+  "k10": {
+    "defer_mean_gt_info": 0.52,
+    "info_mean_gt_blind": 0.8299,
+    "defer_mean_gt_blind": 0.9792
+  },
+  "d0_defer_mean_gt_blind": 0.9792,
+  "d1_defer_mean_gt_blind": 0.9792,
+  "d2_defer_mean_gt_blind": 0.9792,
+  "d3_defer_mean_gt_blind": 0.9792,
+  "t0.85": {
+    "blind": 0.7117,
+    "info": 0.8031,
+    "defer": 0.7733
+  },
+  "t0.95": {
+    "blind": 0.7956,
+    "info": 0.8862,
+    "defer": 0.8593
+  },
+  "t1.0": {
+    "blind": 0.8378,
+    "info": 0.9181,
+    "defer": 0.8979
+  },
+  "t1.05": {
+    "blind": 0.8841,
+    "info": 0.9443,
+    "defer": 0.9362
+  }
+}
