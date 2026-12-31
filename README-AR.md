@@ -31,7 +31,7 @@
 - [`papers/QUESTION-MAP-AR.md`](papers/QUESTION-MAP-AR.md) / [`papers/QUESTION-MAP-EN.md`](papers/QUESTION-MAP-EN.md) — الورقة المضادة: خريطة نطاقات السؤال.
 - [`papers/COUNTER-PAPER-AR.md`](papers/COUNTER-PAPER-AR.md) / [`papers/COUNTER-PAPER-EN.md`](papers/COUNTER-PAPER-EN.md) — الورقة المضادة، صورتها الأولى.
 - [`papers/REJECTED-KEY-PAPER-AR.md`](papers/REJECTED-KEY-PAPER-AR.md) / [`papers/REJECTED-KEY-PAPER-EN.md`](papers/REJECTED-KEY-PAPER-EN.md) — المفتاح المرفوض يتذكّر صانعه: السفينة والمفتاح والأرشيف، التعرّف قبل إعادة الفحص.
-- [`receivers/`](receivers/) — ما وصل إلى المستقبِلين، وما تغير.
+- [`receivers/`](receivers/) — انتقال المعرفة بين المستقبِلين، مقيسًا عند المستقبِل: ما حُسم (V₁ − V₀ = G − H)، وما بقي في المرة التالية حين لا يذكّر أحد، وما يكشفه وصف المستقبِل نفسه — أثر الاستقبال معرفةً تعود إلى المرسِل. ابدأ بـ[مقدمة الأوراق](receivers/README.md).
 
 ## الدوائر
 

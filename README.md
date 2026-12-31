@@ -31,7 +31,7 @@ Governing form **G = (μ, γ, A, δmax, π)**, with κ as the confirming door. �
 - [`papers/QUESTION-MAP-EN.md`](papers/QUESTION-MAP-EN.md) / [`papers/QUESTION-MAP-AR.md`](papers/QUESTION-MAP-AR.md) — the counter-paper: a map of the question's scopes.
 - [`papers/COUNTER-PAPER-EN.md`](papers/COUNTER-PAPER-EN.md) / [`papers/COUNTER-PAPER-AR.md`](papers/COUNTER-PAPER-AR.md) — the counter-paper, first form.
 - [`papers/REJECTED-KEY-PAPER-EN.md`](papers/REJECTED-KEY-PAPER-EN.md) / [`papers/REJECTED-KEY-PAPER-AR.md`](papers/REJECTED-KEY-PAPER-AR.md) — the rejected key remembers its maker: ship, key, archive, recognition before re-examination.
-- [`receivers/`](receivers/) — what arrived at the receivers, and what changed.
+- [`receivers/`](receivers/) — knowledge transfer between receivers, measured at the receiver: what settled (V₁ − V₀ = G − H), what remained the next time when no one reminds, and what the receiver's own description reveals — the trace of reception as knowledge returning to the sender. Start with the [introduction to the papers](receivers/README.md).
 
 ## The circles
 
